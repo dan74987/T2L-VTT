@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Tour du Léman en VTTAE 2027</title>
+
+<style>
+
+:root{
+    --bleu:#005ea8;
+    --vert:#3d9c58;
+    --gris:#f5f7fa;
+    --texte:#2c3e50;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Segoe UI",Arial,sans-serif;
+    color:var(--texte);
+    line-height:1.7;
+}
+
+font-family:"Segoe UI",Arial,sans-serif;
+    color:var(--texte);
+    line-height:1.7;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:0 20px;
+}
+
+section{
+    padding:80px 0;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+h1,h2,h3{
+    font-weight:700;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:#fff;
+    color:var(--bleu);
+    border-radius:35px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("images/hero-leman.jpg") center center/cover;
+    color:white;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.logo{
+    width:140px;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:4rem;
+    line-height:1.1;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin:25px 0;
+}
+
+.stats{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:30px 0;
+}
+.stats span{
+    padding:10px 16px;
+    border-radius:30px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(5px);
+}
+
+.two-col{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.rounded{
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    color:var(--bleu);
+    font-size:2.3rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:var(--bleu);
+}
+
+.carte-generale{
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.10);
+}
+
+.stage{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+    margin-bottom:40px;
+}
+
+.stage-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.stage-info{
+    padding:30px;
+}
+
+.stage-info h3{
+    color:var(--bleu);
+}
+
+.km{
+    margin:15px 0;
+    font-weight:bold;
+    color:var(--vert);
+}
+
+.highlight{
+    background:var(--gris);
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.quote{
+    background:var(--bleu);
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+   
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.info{
+    background:var(--gris);
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.cta{
+    background:
+    linear-gradient(rgba(0,0,0,.40),rgba(0,0,0,.40)),
+    url("images/hero-leman.jpg") center/cover;
+    color:white;
+    text-align:center;
+    padding:140px 20px;
+}
+
+.cta h2{
+    font-size:3rem;
+}
+
+footer{
+    background:#102030;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+.two-col,
+.stage-grid{
+    grid-template-columns:1fr;
+}
+
+.cta h2{
+    font-size:2rem;
+}
+/* ===== Informations complémentaires ===== */
+
+.info-section{
+    background:var(--gris);
+}
+
+.notice-box{
+    background:white;
+    border-left:6px solid var(--bleu);
+    border-radius:18px;
+    padding:28px;
+    margin-bottom:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,.06);
+}
+
+.notice-box h3{
+    color:var(--bleu);
+    margin-bottom:15px;
+}
+
+.notice-box ul{
+    padding-left:20px;
+}
+
+.notice-box ul li{
+    margin-bottom:8px;
+}
+
+.equipement-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.table-niveau{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 3px 12px rgba(0,0,0,.05);
+}
+
+.table-niveau th{
+    background:var(--bleu);
+    color:white;
+    padding:14px;
+    text-align:left;
+}
+
+.table-niveau td{
+    padding:14px;
+    border-bottom:1px solid #e7ecf2;
+}
+
+.table-niveau tr:nth-child(even){
+    background:#fafcfe;
+}
+
+.box-niveau{
+    border-left-color:var(--vert);
+}
+
+.box-materiel{
+    border-left-color:var(--bleu);
+}
+
+.box-important{
+    background:#edf5fc;
+    border-left-color:var(--bleu);
+}
+
+.box-securite{
+    background:#eef7f0;
+    border-left-color:var(--vert);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="container">
+
+<div class="hero-content">
+
+<img src="images/logo-t2l.jpg" class="logo" alt="T2L">
+
+<h1>Tour du Léman en VTTAE</h1>
+
+<p>
+5 jours de découverte, de convivialité et de partage
+autour du plus beau lac alpin d'Europe.
+</p>
+
+<div class="stats">
+<span>🚴 282 km</span>
+<span>⛰ 5 252 m D+</span>
+<span>👥 2 groupes de niveau</span>
+<span>🧭 4 animateurs bénévoles</span>
+<span>🎒 Bagages transférés</span>
+<span> France & Suisse</span>
+</div>
+
+<a href="#infos" class="btn">Je m'informe</a>
+
+</div>
+
+</div>
+
+</header>
+
+<section>
+<div class="container">
+
+<div class="two-col">
+
+<div class="rounded">
+<img src="images/repas.jpg" alt="">
+</div>
+
+<div>
+
+<h2>Une aventure à partager</h2>
+
+<p>
+Pendant cinq jours, nous découvrirons ensemble les plus beaux itinéraires du Tour du Léman.
+</p>
+
+<p>
+Entre vignobles classés à l’UNESCO, villages de caractère, forêts jurassiennes et panoramas alpins, chaque étape apportera son lot de découvertes.
+</p>
+
+<p>
+L'objectif n'est pas la performance mais le plaisir de rouler ensemble dans la convivialité et la bonne humeur.
+Toutefois, ce voyage s'adresse à des pratiquants disposant d'une bonne expérience du VTTAE et d'une condition physique suffisante pour profiter pleinement des cinq journées de randonnée.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="highlight">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Le parcours en un coup d'œil</h2>
+</div>
+
+<div class="carte-generale">
+<img src="images/carte-generale.png" alt="">
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+<div class="section-title">
+<h2>Pourquoi participer ?</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚴 Deux groupes de niveau</h3>
+<p>Rouler à son rythme et selon ses attentes.</p>
+</div>
+
+<div class="card">
+<h3>👥 Encadrement bénévole</h3>
+<p>Deux animateurs expérimentés par groupe.</p>
+</div>
+
+<div class="card">
+<h3>🎒 Bagages transférés</h3>
+<p>Profiter pleinement de chaque étape.</p>
+</div>
+
+<div class="card">
+<h3>🤝 Esprit associatif</h3>
+<p>Convivialité, entraide et découverte.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="highlight">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Les 5 étapes</h2>
+</div>
+
+<div class="stage">
+<div class="stage-grid">
+<img src="images/etape1.png">
+<div class="stage-info">
+<h3>Jour 1 - Thonon → Saint-Gingolph</h3>
+<p class="km">50,4 km • +1275 m</p>
+
+<img src="images/chapelle.jpg" style="margin-top:20px;border-radius:12px;">
+
+<p style="margin-top:20px">
+Premiers panoramas sur le Léman et découverte du Géopark du Chablais.
+</p>
+
+
+</div>
+</div>
+</div>
+
+<div class="stage">
+<div class="stage-grid">
+<img src="images/etape2.png">
+<div class="stage-info">
+<h3>Jour 2 - Saint-Gingolph → Lutry</h3>
+<p class="km">52,9 km • +1332 m</p>
+
+<img src="images/lavaux.jpg" style="margin-top:20px;border-radius:12px;">
+
+<p style="margin-top:20px">
+Le château de Chillon, la Riviera Vaudoise et les prestigieux vignobles de Lavaux.
+</p>
+
+</div>
+</div>
+</div>
+
+<div class="stage">
+<div class="stage-grid">
+<img src="images/etape3.png">
+<div class="stage-info">
+<h3>Jour 3 - Lutry → Gilly</h3>
+<p class="km">63,5 km • +1161 m</p>
+
+<img src="images/foret.jpg" style="margin-top:20px;border-radius:12px;">
+
+<p style="margin-top:20px">
+Après les paisibles bords du lac à Lausane retour dans le vignoble et la forêt .
+</p>
+
+</div>
+</div>
+</div>
+
+<div class="stage">
+<div class="stage-grid">
+<img src="images/etape4.png">
+<div class="stage-info">
+<h3>Jour 4 - Gilly → Genève</h3>
+<p class="km">53,7 km • +825 m</p>
+
+<img src="images/prairie.jpg" style="margin-top:20px;border-radius:12px;">
+
+<p style="margin-top:20px">
+Nous quittons bientôt les vignes pour trouver un joli chemin forestier à flanc de montagne sous la Dôle puis plonger sur la campagne genevoise .
+</p>
+
+</div>
+</div>
+</div>
+
+<div class="stage">
+<div class="stage-grid">
+<img src="images/etape5.png">
+<div class="stage-info">
+<h3>Jour 5 - Genève → Thonon</h3>
+<p class="km">61,4 km • +659 m</p>
+
+<img src="images/ballaison.jpg" style="margin-top:20px;border-radius:12px;">
+
+<p>
+Retour sur les rives savoyardes du Léman via Yvoire.
+</p>
+
+</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="two-col">
+
+<div>
+<h2>L'esprit T2L</h2>
+
+<p>
+Le Tour du Léman est avant tout une aventure collective.
+Le partage, la solidarité et l'entraide font partie intégrante du séjour.
+</p>
+
+<p>
+Chaque participant trouve sa place dans le groupe et bénéficie de l'expérience des animateurs bénévoles.
+</p>
+
+</div>
+
+<div class="rounded">
+<img src="images/entraide.jpg">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Galerie</h2>
+</div>
+<div class="gallery">
+
+
+<img src="images/loups.jpg">
+<img src="images/saint-gingolf.jpg">
+<img src="images/lavaux.jpg">
+<img src="images/vignes.jpg">
+<img src="images/coquelicots.jpg">
+<img src="images/geneve.jpg">
+
+</div>
+
+</div>
+
+
+</section>
+
+<section class="quote">
+
+<p>
+« Les paysages sont magnifiques, mais les meilleurs souvenirs naissent souvent des moments partagés ensemble. »
+</p>
+ 
+</section>
+ 
+<section id="infos">
+ 
+<div class="container">
+ 
+<div class="section-title">
+<h2>Informations pratiques</h2>
+</div>
+ 
+<div class="info-grid">
+ 
+<div class="info">
+<h3>Durée</h3>
+<p>5 jours / 4 nuits</p>
+</div>
+ 
+<div class="info">
+<h3>Distance</h3>
+<p>282 km</p>
+</div>
+ 
+<div class="info">
+<h3>Dénivelé</h3>
+<p>5 252 m D+</p>
+</div>
+ 
+<div class="info">
+<h3>Organisation</h3>
+<p>4 animateurs bénévoles</p>
+</div>
+ 
+<div class="info">
+<h3>Groupes</h3>
+<p>2 niveaux</p>
+</div>
+ 
+<div class="info">
+<h3>Bagages</h3>
+<p>Transport quotidien</p>
+</div>
+ 
+</div>
+ 
+</div>
+ 
+</section>
+
+<section class="info-section">
+
+<div class="container">
+
+<div class="section-title">
+<h2>À qui s'adresse ce séjour ?</h2>
+</div>
+
+<div class="notice-box box-niveau">
+
+<h3>🚴 Niveau requis</h3>
+
+<p>
+Le Tour du Léman est un véritable voyage itinérant à VTTAE assez accessible
+Toutefois, même avec l'assistance électrique, il nécessite une bonne expérience du VTT ainsi qu'une bonne condition physique afin de profiter pleinement du séjour.
+</p>
+
+<p>
+Ce séjour s'adresse à des pratiquants réguliers ayant déjà l'habitude des sorties longues avec dénivelé.
+</p>
+
+<ul>
+<li>Pratique régulière du VTTAE</li>
+<li>Bonne maîtrise du vélo sur chemins et sentiers</li>
+<li>Bonne condition physique générale</li>
+<li>Capacité à enchaîner plusieurs journées de randonnée</li>
+<li>Habitude des parcours de 50 à 65 km</li>
+</ul>
+
+</div>
+
+<table class="table-niveau">
+
+<tr>
+<th>Étape</th>
+<th>Distance</th>
+<th>Dénivelé positif</th>
+</tr>
+
+<tr>
+<td>Jour 1</td>
+<td>50 km</td>
+<td>+1275 m</td>
+</tr>
+
+<tr>
+<td>Jour 2</td>
+<td>53 km</td>
+<td>+1332 m</td>
+</tr>
+
+<tr>
+<td>Jour 3</td>
+<td>63 km</td>
+<td>+1161 m</td>
+</tr>
+
+<tr>
+<td>Jour 4</td>
+<td>54 km</td>
+<td>+825 m</td>
+</tr>
+
+<tr>
+<td>Jour 5</td>
+<td>61 km</td>
+<td>+659 m</td>
+</tr>
+
+</table>
+
+<p style="margin-top:25px;">
+Deux groupes de niveau seront constitués afin que chacun puisse profiter pleinement du voyage dans une ambiance conviviale et adaptée à son rythme.
+</p>
+
+</div>
+
+</section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Équipement à prévoir</h2>
+</div>
+
+<div class="equipement-list">
+
+<div class="notice-box box-materiel">
+
+<h3>✅ Équipement obligatoire</h3>
+
+<ul>
+<li>🪖 Casque</li>
+<li>🕶️ Lunettes de soleil de bonne qualité</li>
+<li>🚰 Gourde, bidon ou CamelBak (1,5 litre minimum)</li>
+<li>🔧 1 chambre à air de rechange</li>
+<li>🔒 Un antivol</li>
+<li>💡 Éclairage avant obligatoire en Suisse</li>
+</ul>
+
+</div>
+
+<div class="notice-box box-materiel">
+
+<h3>👍 Équipement conseillé</h3>
+
+<ul>
+<li>🧤 Gants de vélo</li>
+<li>🚴 Porte-bidon</li>
+<li>🧰 Multiprise électrique 2 fiches sans prise de terre</li>
+<li>🔋 Batterie du VTTAE de 625 Wh minimum conseillé</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="notice-box box-important">
+
+<h3>💡 Point important : éclairage avant obligatoire en Suisse</h3>
+
+<p>
+La réglementation suisse impose un éclairage avant sur le vélo électrique.
+</p>
+
+<p>
+Si votre vélo n'est pas équipé, il est possible d'installer un kit d'éclairage disponible dans le commerce ou, à défaut, de fixer solidement une lampe frontale à l'avant du vélo.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="info-section">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Sécurité et règlement</h2>
+</div>
+
+<div class="notice-box box-securite">
+
+<h3>⚠️ Respect du Code de la route</h3>
+
+<p>
+Le respect du Code de la route est obligatoire pendant toute la durée du séjour, aussi bien en France qu'en Suisse.
+</p>
+
+<p>
+Chaque participant demeure responsable de sa conduite et de son comportement.
+</p>
+
+</div>
+
+<div class="notice-box">
+
+<h3>🧭 Consignes des accompagnateurs</h3>
+
+<p>
+Pour garantir la sécurité du groupe et le bon déroulement du séjour, les consignes données par les animateurs devront être respectées.
+</p>
+
+</div>
+
+<div class="notice-box">
+
+<h3>🌦️ Adaptation du parcours</h3>
+
+<p>
+Le trajet pourra être modifié par les accompagnateurs en fonction :
+</p>
+
+<ul>
+<li>des conditions météorologiques ;</li>
+<li>de l'état des chemins ;</li>
+<li>de restrictions locales ;</li>
+<li>ou de toute circonstance exceptionnelle.</li>
+</ul>
+
+</div>
+
+<div class="notice-box">
+
+<h3>🤝 Esprit du séjour</h3>
+
+<p>
+Le Tour du Léman est une aventure collective fondée sur le respect, la convivialité, l'entraide et le plaisir du partage.
+</p>
+
+</div>
+
+</div>
+
+</section>
+ 
+<section class="cta">
+ 
+<h2>Plus qu'un tour du lac</h2>
+ 
+<p style="font-size:1.4rem;margin:20px 0">
+Une aventure humaine à partager
+</p>
+ 
+<a href="#" class="btn">
+Demander des informations
+</a>
+ 
+</section>
+ 
+<footer>
+ 
+Tour du Léman VTTAE 2027 • Association T2L
+ 
+</footer>
+ 
+</body>
+</html>
+
+
+<header class="hero">
+
+<div class="container">
+
+<div class="hero-content">
+
+<img src="images/logo-t2l.png" class="logo" alt="T2L">
+
+<h1>Tour du Léman en VTTAE</h1>
+
+<p>
+5 jours de découverte, de convivialité et de partage
+autour du plus beau lac alpin d'Europe.
+</p>
+
+<div class="stats">
+<span>🚴 282 km</span>
+<span>⛰ 5 252 m D+</span>
+<span>👥 2 groupes</span>
+<span>🧭 4 animateurs</span>
+<span>🎒 Bagages transférés</span>
+<span>🇫🇷 🇨🇭 France & Suisse</span>
+</div>
+
+<a href="#infos" class="btn">Je m'informe</a>
+
+</div>
+
+</div>
+
+</header>
+
+<section>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="two-col">
+
+<div class="rounded">
+<img src="images/repas.jpg" alt="">
+</div>
+
+<div>
+
+<h2>Une aventure à partager</h2>
+
+<p>
+Pendant cinq jours, nous découvrirons ensemble les plus beaux itinéraires du Tour du Léman.
+</p>
+
+<p>
+Entre vignobles classés à l’UNESCO, villages de caractère, forêts jurassiennes et panoramas alpins, chaque étape apportera son lot de découvertes.
+</p>
+
+<p>
+L'objectif n'est pas la performance mais le plaisir de rouler ensemble dans la convivialité et la bonne humeur.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="highlight">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Le parcours en un coup d'œil</h2>
+</div>
+
+<div class="section-title">
+<h2>Pourquoi participer ?</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚴 Deux groupes de niveau</h3>
+<p>Rouler à son rythme et selon ses attentes.</p>
+</div>
+
+<div class="card">
+<h3>👥 Encadrement bénévole</h3>
+<p>Deux animateurs expérimentés par groupe.</p>
+</div>
+
+<div class="card">
+<h3>🎒 Bagages transférés</h3>
+<p>Profiter pleinement de chaque étape.</p>
+</div>
+
+<div class="card">
+<h3>🤝 Esprit associatif</h3>
+<p>Convivialité, entraide et découverte.</p>
+</div>
+
+</div>
+
+</div>
+
+
+</section>
+
+<footer>
+
+</html>
